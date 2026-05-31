@@ -1,0 +1,24 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Sensitive — never commit real secrets/vars
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Keep example tfvars (dev.tfvars is generic/non-secret), ignore personal ones
+secrets.tfvars
+*.local.tfvars
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
